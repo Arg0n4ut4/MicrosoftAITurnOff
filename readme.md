@@ -225,7 +225,6 @@ Best practices
 
 - Test manual execution before scheduling.
 - Monitor logs and run `auditoria_ai.ps1` after reboot to confirm changes.
-- For enterprise distribution, prefer GPO or Endpoint Management over local scheduled tasks.
 
 ---
 
